@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Portfolio Website Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <div class="quote">
+        <div class="wrapper">
+            <header>
+                <div class="logo">
+                    <i class="fa-solid fa-user"></i>
+                    <div class="logo-text">Autobiography</div>
+                </div>
+                <nav>
+                    <div class="togglebtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="EarlyLife.html">Early Life</a></li>
+                        <li><a href="Education.html">Education</a></li>
+                        <li><a href="HobbiesInterests.html">Hobbies and Interests</a></li>
+                        <li><a href="GoalsLife.html">Goals in Life</a></li>
+                        <li><a href="FavouriteQuote.html">Favorite Quote</a></li>
+                        <li><a href="Contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <div class="central">
+                 <div class="rectangle">
+                    <p>
+                        "It sure isn't sunshine and rainbows, but there are people who taught me to never give up. <br>
+                        They've been guiding me and showing me all the beautiful things in the world. <br> 
+                        I love them, and I love what they love. <br>
+                        We're connected by this sword. It will burn up the darkness to make way for light! <br>
+                        This will be our path back home!"
+                    </p>
+                    <p class="author">
+                        - Kiana Kaslana, Everlasting Flames Animated Short
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+
+    <script>
+
+        var togglebtn = document.querySelector('.togglebtn');
+        var nav = document.querySelector('.nav-links');
+        var links = document.querySelectorAll('.nav-links li');
+
+        togglebtn.addEventListener("click", function() {
+            this.classList.toggle("click");
+            nav.classList.toggle("open");
+        });
+
+        var typed=new Typed(".input",{
+            strings:["Frontend Developer","Backend Developer","Web Developer", "Novel Author","Tech Enthusiast", "Amateur Gamer", "Music Lover", "Anime Fan", "Light Novel Reader", "Novel Reader"],
+            typeSpeed:70,
+            backSpeed:55,
+            loop:true
+        });
+
+    </script>
+
+</body>
+
+</html>

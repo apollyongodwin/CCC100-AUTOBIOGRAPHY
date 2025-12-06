@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Portfolio Website Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="goal">
+        <div class="wrapper">
+            <header>
+                <div class="logo">
+                    <i class="fa-solid fa-user"></i>
+                    <div class="logo-text">Autobiography</div>
+                </div>
+                <nav>
+                    <div class="togglebtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="EarlyLife.html">Early Life</a></li>
+                        <li><a href="Education.html">Education</a></li>
+                        <li><a href="HobbiesInterests.html">Hobbies and Interests</a></li>
+                        <li><a href="GoalsLife.html">Goals in Life</a></li>
+                        <li><a href="FavouriteQuote.html">Favorite Quote</a></li>
+                        <li><a href="Contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <div class="central goal-central">
+                <div class="icons">
+                    <i class="fa-solid fa-gamepad"></i>
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <i class="fa-solid fa-briefcase"></i>
+                    <i class="fa-solid fa-chart-line"></i>
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+
+                 <div class="rectangle goal-rectangle">
+                    <p class="n">
+                        I’ll admit it—I’m still figuring out what my future looks like. 
+                        I’ve always dreamed of creating my own game, yet motivation and procrastination constantly wrestle for control. 
+                        I’ve written stories I’m proud of, though they’ve been waiting almost a year for me to return to them. 
+                        I want a career that aligns with my course, even if I’m still exploring what specific path that might be. 
+                        I’m not actively searching for romance either—dating seems both interesting and inconvenient. 
+                        If needed, I could probably survive as a full-time statistician, if there's someone out there willing to hire me. 
+                        But above all, my biggest dream is simple: to become successful enough to relax, create freely, and enjoy life at my own pace. 
+                        And maybe, just maybe, finally finish that 50-chapter backlog I’ve been avoiding for the past year.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+
+    <script>
+
+        var togglebtn = document.querySelector('.togglebtn');
+        var nav = document.querySelector('.nav-links');
+        var links = document.querySelectorAll('.nav-links li');
+
+        togglebtn.addEventListener("click", function() {
+            this.classList.toggle("click");
+            nav.classList.toggle("open");
+        });
+
+    </script>
+
+</body>
+
+</html>

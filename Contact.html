@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Portfolio Website Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="hero-header">
+        <div class="wrapping">
+            <header>
+                <div class="logo">
+                    <i class="fa-solid fa-user"></i>
+                    <div class="logo-text">Autobiography</div>
+                </div>
+                <nav>
+                    <div class="togglebtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="EarlyLife.html">Early Life</a></li>
+                        <li><a href="Education.html">Education</a></li>
+                        <li><a href="HobbiesInterests.html">Hobbies and Interests</a></li>
+                        <li><a href="GoalsLife.html">Goals in Life</a></li>
+                        <li><a href="FavouriteQuote.html">Favorite Quote</a></li>
+                        <li><a href="Contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <div class="container">
+                <div class="hero-pic">
+                    <img src="main_photo.jpg" alt="profile pic">
+                </div>
+
+                <div class="hero-text">
+                    <h2>Sam Ezra K. Capangpangan</h2>
+                    <ul class="list"> 
+                        <li>DITO: (+63) 991 854 8077</li>
+                        <li>GLOBE: (+63) 915 574 2380</li>
+                        <li></li>
+                    </ul>
+
+                    <div class="social">
+                        <a href="https://www.facebook.com/samezra.capangpangan/"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="gmail.txt"><i class="fa-brands fa-google"></i></a>
+                        <a href="https://github.com/apollyongodwin"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+
+    <script>
+
+        var togglebtn = document.querySelector('.togglebtn');
+        var nav = document.querySelector('.nav-links');
+        var links = document.querySelectorAll('.nav-links li');
+
+        togglebtn.addEventListener("click", function() {
+            this.classList.toggle("click");
+            nav.classList.toggle("open");
+        });
+
+        var typed=new Typed(".input",{
+            strings:["Frontend Developer","Backend Developer","Web Developer", "Novel Author","Tech Enthusiast", "Amateur Gamer", "Music Lover", "Anime Fan", "Light Novel Reader", "Novel Reader"],
+            typeSpeed:70,
+            backSpeed:55,
+            loop:true
+        });
+
+    </script>
+
+</body>
+
+</html>

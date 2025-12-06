@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Portfolio Website Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-education">
+    
+    <div class="education">
+        <div class="wrapper">
+            <header>
+                <div class="logo">
+                    <i class="fa-solid fa-user"></i>
+                    <div class="logo-text">Autobiography</div>
+                </div>
+                <nav>
+                    <div class="togglebtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="EarlyLife.html">Early Life</a></li>
+                        <li><a href="Education.html">Education</a></li>
+                        <li><a href="HobbiesInterests.html">Hobbies and Interests</a></li>
+                        <li><a href="GoalsLife.html">Goals in Life</a></li>
+                        <li><a href="FavouriteQuote.html">Favorite Quote</a></li>
+                        <li><a href="Contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <div class="central">
+                <div class="education-grid">
+                    <a class="education-box" href="https://maps.app.goo.gl/QpkxMTe9jGsLe4rj7" aria-label="Kindergarten details">
+                        <h3>Kindergarten</h3>
+                        <p>City Central School</p>
+                    </a>
+                    <a class="education-box" href="https://maps.app.goo.gl/iihTsCbhY7xKT4Fd8" aria-label="Elementary details">
+                        <h3>Elementary</h3>
+                        <p>Tambo Central School</p>
+                    </a>
+                    <a class="education-box" href="https://maps.app.goo.gl/fzEzyr8rrmxPwFaWA" aria-label="High School details">
+                        <h3>High School</h3>
+                        <p>MSU-IIT IDS (Junior & Senior HS)</p>
+                    </a>
+                    <a class="education-box" href="https://maps.app.goo.gl/hxQongVvZp17tsKP6" aria-label="College details">
+                        <h3>College / University</h3>
+                        <p>MSU-IIT</p>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+
+    <script>
+
+        var togglebtn = document.querySelector('.togglebtn');
+        var nav = document.querySelector('.nav-links');
+        var links = document.querySelectorAll('.nav-links li');
+
+        togglebtn.addEventListener("click", function() {
+            this.classList.toggle("click");
+            nav.classList.toggle("open");
+        });
+
+        var typed=new Typed(".input",{
+            strings:["Frontend Developer","Backend Developer","Web Developer", "Novel Author","Tech Enthusiast", "Amateur Gamer", "Music Lover", "Anime Fan", "Light Novel Reader", "Novel Reader"],
+            typeSpeed:70,
+            backSpeed:55,
+            loop:true
+        });
+
+    </script>
+
+</body>
+
+</html>

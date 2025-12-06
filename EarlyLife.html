@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Portfolio Website Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-earlylife">
+    <div class="header-container">
+        <div class="wrapping">
+            <header>
+                <div class="logo">
+                    <i class="fa-solid fa-user"></i>
+                    <div class="logo-text">Autobiography</div>
+                </div>
+
+                <div class="navwrapper">
+                    <nav>
+                        <div class="togglebtn">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <ul class="nav-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="EarlyLife.html">Early Life</a></li>
+                            <li><a href="Education.html">Education</a></li>
+                            <li><a href="HobbiesInterests.html">Hobbies and Interests</a></li>
+                            <li><a href="GoalsLife.html">Goals in Life</a></li>
+                            <li><a href="FavouriteQuote.html">Favorite Quote</a></li>
+                            <li><a href="Contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </header>
+        </div>
+    </div>
+    
+    <div class="life">
+        <section class="one">
+            <div class="section-inner">
+                <h1>Roots</h1>
+                <p>My name is Sam Ezra K. Capangpangan, born and raised in Iligan—a city I’ve rarely ever left. Most of my life unfolded in the same streets and neighborhoods I grew up in, shaping me into who I am today.</p>
+            </div>
+        </section>
+
+        <section class="two">
+            <div class="section-inner">
+                <h1>A Troublesome Kid</h1>
+                <p>I’ve always been a bit of a handful—and honestly, that hasn’t changed much. During my kindergarten and elementary years, getting into trouble was almost part of my daily routine. I frequently came home late, whether because I wandered into computer shops, spent hours at a friend’s house, or simply got caught up playing with neighborhood kids.</p>
+            </div>
+        </section>
+
+        <section class="three">
+            <div class="section-inner">
+                <h1>Grounded Adventures</h1>
+                <p>My constant late returns earned me countless groundings. At one point, I was strictly forbidden from coming home late at all, with the threat of losing every device I owned. Maybe that’s what pushed me into becoming somewhat of a shut-in. I still went out for school, of course, but outside of that, I rarely stepped out of the house.</p>
+            </div>
+        </section>
+
+        <section class="four">
+            <div class="section-inner">
+                <h1>The Pandemic Years</h1>
+                <p>The pandemic only made that tendency stronger. It hit in the last quarter of my 7th grade and lasted until the early months of 10th grade. Those years isolated me even more, reinforcing my stay-at-home habits and giving me a lot of time to explore new interests online.</p>
+            </div>
+        </section>
+
+        <section class="five">
+            <div class="section-inner">
+                <h1>Discovering Cosplay</h1>
+                <p>Eventually, I discovered the world of cosplay—the art of becoming characters from stories, games, and media. That fascination quickly turned into a full-blown passion. Over time, I built up a wardrobe of outfits and costumes, including at least eight different 4-piece suit sets in various colors, each complete with matching neckties.</p>
+                <p>I didn’t stop at clothing either. I started crafting props, weapons, and accessories, eventually becoming the go-to maker for cosplay items in our high school events. Cosplay became one of the biggest creative influences in my life.</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+
+    <script>
+
+        var togglebtn = document.querySelector('.togglebtn');
+        var nav = document.querySelector('.nav-links');
+        var links = document.querySelectorAll('.nav-links li');
+
+        togglebtn.addEventListener("click", function() {
+            this.classList.toggle("click");
+            nav.classList.toggle("open");
+        });
+
+        var typed=new Typed(".input",{
+            strings:["Frontend Developer","Backend Developer","Web Developer", "Novel Author","Tech Enthusiast", "Amateur Gamer", "Music Lover", "Anime Fan", "Light Novel Reader", "Novel Reader"],
+            typeSpeed:70,
+            backSpeed:55,
+            loop:true
+        });
+
+    </script>
+
+</body>
+
+</html>
